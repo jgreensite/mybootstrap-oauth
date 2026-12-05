@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — MyBootstrap Rclone</title>
+  <meta name="description" content="Privacy Policy for MyBootstrap Rclone, detailing Google Drive data access, local caching, OAuth credential handling, AI processing, and revocation.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --surface: #f6f8fa;
+      --text: #1f2328;
+      --muted: #59636e;
+      --border: #d0d7de;
+      --accent: #0969da;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --surface: #161b22;
+        --text: #e6edf3;
+        --muted: #8b949e;
+        --border: #30363d;
+        --accent: #58a6ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1rem;
+      margin-bottom: 2rem;
+    }
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin: 0 0 0.5rem;
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav a[aria-current="page"] {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    nav a:hover, nav a:focus-visible {
+      text-decoration: underline;
+    }
+    h1 { font-size: 1.85rem; line-height: 1.25; margin-top: 0; }
+    h2 { font-size: 1.25rem; margin-top: 2rem; }
+    .meta { color: var(--muted); font-size: 0.95rem; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--surface);
+      padding: 0.15em 0.35em;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <p class="brand">MyBootstrap Rclone</p>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="privacy.html" aria-current="page">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: December 5, 2026 · Application: MyBootstrap Rclone</p>
+
+      <p>
+        This Privacy Policy describes how <strong>MyBootstrap Rclone</strong> accesses,
+        uses, stores, and handles Google user data when connecting an operator-managed
+        Rclone client to Google Drive. MyBootstrap Rclone is a privately operated
+        infrastructure integration for governed software-development collaboration and
+        automation, not a public multi-user service.
+      </p>
+
+      <h2>1. Google User Data Accessed</h2>
+      <p>
+        When authorized by the operator, MyBootstrap Rclone requests the
+        <code>https://www.googleapis.com/auth/drive</code> OAuth scope and accesses:
+      </p>
+      <ul>
+        <li>Files, folders, and associated file metadata stored in the authorized Google Drive account.</li>
+        <li>OAuth access and refresh tokens issued by Google to maintain authenticated Rclone sessions.</li>
+      </ul>
+
+      <h2>2. Why Full Google Drive Access Is Requested</h2>
+      <p>
+        Full Google Drive read and write access (<code>https://www.googleapis.com/auth/drive</code>)
+        is requested because Rclone's Google Drive filesystem mount and synchronization
+        backend requires read/write access across operator-designated folders to create,
+        read, update, rename, and organize collaboration files reliably.
+      </p>
+
+      <h2>3. How Collaboration Data Is Used</h2>
+      <p>
+        Google Drive data accessed through MyBootstrap Rclone is used solely to support
+        the operator's governed software-development workflows, including reading and
+        writing engineering directives, collaboration artifacts, documentation, and
+        operational status records. Data is not used for advertising, profiling, or
+        commercial resale.
+      </p>
+
+      <h2>4. Local Storage, Rclone Caching, and Credential Handling</h2>
+      <ul>
+        <li><strong>Local caching:</strong> Files and directory metadata accessed through the Rclone mount may be temporarily cached on the operator's local host to support filesystem operations and reduce API rate-limit errors.</li>
+        <li><strong>OAuth credentials:</strong> OAuth client configuration and access/refresh tokens are stored locally on the operator's host within Rclone's configuration under the operator's operating-system account permissions.</li>
+        <li><strong>No central multi-tenant server:</strong> MyBootstrap Rclone does not operate a shared external web backend or central third-party database storing Google Drive contents.</li>
+      </ul>
+
+      <h2>5. Retention and Deletion</h2>
+      <p>
+        Files remain in the operator's Google Drive account until modified or deleted by
+        the operator or authorized workflows. Local Rclone cache files are transient and
+        managed by Rclone's local cache lifecycle on the operator's host. OAuth tokens
+        remain stored locally until revoked or removed from the local Rclone configuration.
+        MyBootstrap Rclone does not enforce an independent fixed retention schedule;
+        retention and deletion are controlled directly by the operator.
+      </p>
+
+      <h2>6. Access Controls and Operator Oversight</h2>
+      <p>
+        Access is restricted to the operator's dedicated Google Cloud project, desktop
+        OAuth client, and operator-controlled host environment. All configuration,
+        mounting, and workflow execution occur under the operator's oversight.
+      </p>
+
+      <h2>7. Processing by Authorized AI Agents and External AI Providers</h2>
+      <p>
+        As part of the operator's software-development workflows, authorized AI coding
+        and research agents—including local models and external hosted AI service
+        providers configured by the operator—may read or write collaboration directives,
+        artifacts, and status records from the mounted Google Drive workspace. When
+        hosted AI services are used at the operator's direction, the contents of those
+        selected files or excerpts may leave the local computer and be transmitted to
+        those external AI providers under the operator's accounts and those providers'
+        applicable terms and privacy policies.
+      </p>
+
+      <h2>8. Data Sharing and External Publication</h2>
+      <p>
+        MyBootstrap Rclone does not sell Google user data or share it with advertisers or
+        data brokers. At the operator's direction, derived engineering artifacts, issue
+        updates, pull requests, or status notifications may be published to external
+        collaboration services configured by the operator, such as GitHub or messaging
+        integrations (for example, Slack, where enabled by the operator). Any information
+        published to those services is governed by the operator's configuration and the
+        destination service's policies.
+      </p>
+
+      <h2>9. Revoking Access</h2>
+      <p>
+        The operator may revoke MyBootstrap Rclone's access to Google Drive at any time
+        through Google Account third-party access settings at
+        <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>,
+        and may delete local OAuth tokens and cached files directly from the host's
+        Rclone configuration and cache directories.
+      </p>
+
+      <h2>10. Google API Services User Data Policy &amp; Limited Use</h2>
+      <p>
+        MyBootstrap Rclone's use and transfer to any other app of information received
+        from Google APIs will adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+        including the Limited Use requirements.
+      </p>
+
+      <h2>11. Deletion Requests and Privacy Inquiries</h2>
+      <p>
+        To request deletion of locally cached data or raise privacy questions regarding
+        MyBootstrap Rclone, contact the operator at
+        <a href="mailto:newboyoldboy.devops@gmail.com">newboyoldboy.devops@gmail.com</a>.
+      </p>
+    </main>
+
+    <footer>
+      <p>
+        MyBootstrap Rclone is an independent, privately operated integration and is not
+        affiliated with, endorsed by, or sponsored by Google LLC or the Rclone maintainers.
+      </p>
+      <p>
+        <a href="index.html">Home</a> ·
+        <a href="privacy.html">Privacy Policy</a> ·
+        <a href="terms.html">Terms of Service</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>

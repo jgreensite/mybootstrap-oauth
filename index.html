@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyBootstrap Rclone — Google Drive Integration</title>
+  <meta name="description" content="MyBootstrap Rclone is a privately operated Google Drive integration supporting governed software-development collaboration and automation.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --surface: #f6f8fa;
+      --text: #1f2328;
+      --muted: #59636e;
+      --border: #d0d7de;
+      --accent: #0969da;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --surface: #161b22;
+        --text: #e6edf3;
+        --muted: #8b949e;
+        --border: #30363d;
+        --accent: #58a6ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1rem;
+      margin-bottom: 2rem;
+    }
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin: 0 0 0.5rem;
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav a[aria-current="page"] {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    nav a:hover, nav a:focus-visible {
+      text-decoration: underline;
+    }
+    h1 { font-size: 1.85rem; line-height: 1.25; margin-top: 0; }
+    h2 { font-size: 1.25rem; margin-top: 2rem; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin: 1.25rem 0;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--surface);
+      padding: 0.15em 0.35em;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    footer a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <p class="brand">MyBootstrap Rclone</p>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1>MyBootstrap Rclone</h1>
+      <p>
+        <strong>MyBootstrap Rclone</strong> is a privately operated Google Drive integration
+        supporting governed software-development collaboration and automation. It connects
+        an operator-controlled Rclone client to Google Drive so engineering directives,
+        collaboration artifacts, and status records can be synchronized and accessed
+        reliably within an operator-managed Linux environment.
+      </p>
+
+      <div class="card">
+        <h2>Application Summary</h2>
+        <ul>
+          <li><strong>Application name:</strong> MyBootstrap Rclone</li>
+          <li><strong>Operating model:</strong> Private, single-operator infrastructure (not a public multi-tenant service)</li>
+          <li><strong>Integration client:</strong> Rclone desktop OAuth client</li>
+          <li><strong>Requested Google Drive scope:</strong> <code>https://www.googleapis.com/auth/drive</code></li>
+        </ul>
+      </div>
+
+      <h2>Why Google Drive Access Is Requested</h2>
+      <p>
+        MyBootstrap Rclone requests read and write access to Google Drive
+        (<code>https://www.googleapis.com/auth/drive</code>) so Rclone can mount and
+        synchronize the operator's designated Google Drive workspace. This enables
+        reading and writing collaboration directives, technical documentation, review
+        artifacts, and operational status records used in governed software-development
+        workflows.
+      </p>
+
+      <h2>Data Handling &amp; Transparency</h2>
+      <p>
+        Data handling, local Rclone caching, OAuth token storage, potential processing by
+        operator-authorized AI agents and external AI service providers, and access
+        revocation are documented in detail in the
+        <a href="privacy.html">Privacy Policy</a>. Usage conditions are described in the
+        <a href="terms.html">Terms of Service</a>.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Operator contact for support, privacy inquiries, or access revocation questions:
+        <a href="mailto:newboyoldboy.devops@gmail.com">newboyoldboy.devops@gmail.com</a>
+      </p>
+    </main>
+
+    <footer>
+      <p>
+        MyBootstrap Rclone is an independent, privately operated integration and is not
+        affiliated with, endorsed by, or sponsored by Google LLC or the Rclone maintainers.
+      </p>
+      <p>
+        <a href="index.html">Home</a> ·
+        <a href="privacy.html">Privacy Policy</a> ·
+        <a href="terms.html">Terms of Service</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
